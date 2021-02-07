@@ -1,1 +1,1 @@
-Welcome to the csharp-monero-rpc-client wiki!
+Welcome to the Monero C# Json-Rpc Library Wiki!
